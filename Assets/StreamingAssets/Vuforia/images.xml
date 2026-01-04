@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="skodelica" size="0.159000 0.159000" />
+    <ImageTarget name="skatla" size="0.159000 0.159000" />
+    <ImageTarget name="piskott" size="0.159000 0.110620" />
+    <ImageTarget name="cukri" size="0.148000 0.098667" />
+    <ImageTarget name="cajnik" size="0.159000 0.159000" />
+  </Tracking>
+</QCARConfig>
